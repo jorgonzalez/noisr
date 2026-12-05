@@ -8,11 +8,17 @@ It works like the presets of [29a.ch's Noise Generator](https://29a.ch/noise-gen
 in an app that keeps playing with the screen off. It has no equalizer or brain wave
 controls: each preset has its settings built in.
 
+<p>
+  <img src="docs/screenshots/main-0.1.0.png" alt="Main screen: the noises and presets, Pink playing, volume, a 30-minute sleep timer and fade in" width="270">
+</p>
+
 ## Download
 
-There is no release yet. When there is one, the APK will be in [releases/](releases/),
-with its SHA-256 here. noisr will also be submitted to F-Droid.
-What's in each version: [CHANGELOG.md](CHANGELOG.md).
+**[noisr-0.1.0.apk](https://github.com/jorgonzalez/noisr/raw/main/releases/noisr-0.1.0.apk)**
+(Android 8.0 or newer). What's in each version: [CHANGELOG.md](CHANGELOG.md). All versions are
+in [releases/](releases/). noisr will also be submitted to F-Droid.
+
+SHA-256 of noisr-0.1.0.apk: `fa55eb883bd9f36b31de2010d4dc0fa575b80d23fed7502608ac50fdbe68b7d1`
 
 ## Install
 
