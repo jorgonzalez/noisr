@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">noisr</string>
+    <string name="channel_playback">Playback</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="volume">Volume</string>
+    <string name="headphones">Best with headphones</string>
+    <string name="use_headphones">Binaural beat: use headphones</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="off">Off</string>
+    <string name="stops_in">Stops in %1$s</string>
+    <string name="stops_at">Stops at %1$s</string>
+    <string name="fade_in">Fade in</string>
+    <string name="fade_in_detail">Start softly, over 3 seconds</string>
+    <string name="source_code">Source code on GitHub · GPL-3.0</string>
+</resources>
