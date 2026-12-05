@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+*.apk
+# ...except published releases
+!releases/*.apk
+*.aab
+.DS_Store
+.kotlin/
+.tmp/
