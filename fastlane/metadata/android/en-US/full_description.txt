@@ -1,0 +1,20 @@
+<p>noisr is a very simple noise generator, for sleeping, focusing or masking background sound. No accounts, no ads, no tracking, no internet access.</p>
+<p><b>Noises</b></p>
+<ul>
+<li>White, Pink, Brown (Brownian) and Velvet (dark velvet noise)</li>
+</ul>
+<p><b>Presets</b></p>
+<ul>
+<li>Solar Wind: brown noise that slowly swells and fades</li>
+<li>Under Water: muffled pink noise with a gentle sway</li>
+<li>Focus: pink noise with a faint 40 Hz binaural beat (headphones)</li>
+<li>Brain Massage: white noise with a slow 4 Hz binaural beat (headphones)</li>
+</ul>
+<p><b>Also</b></p>
+<ul>
+<li>Volume slider, separate from the phone's volume</li>
+<li>Sleep timer (15, 30, 60 or 90 minutes) with a gentle fade-out</li>
+<li>Optional 3-second fade in</li>
+<li>Plays in the background, with lock-screen and headset controls</li>
+</ul>
+<p>The sound is made on the phone in real time and never repeats. The presets follow those of Jonas Wagner's web Noise Generator (29a.ch), without its equalizer and brain wave controls.</p>
